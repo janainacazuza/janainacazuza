@@ -1,16 +1,32 @@
-# Hi, I'm Janaína
- 
-I'm building toward backend software engineering (Java), with a focus that goes beyond writing code: understanding *how a human problem becomes a system, and how that system is experienced by the person using it*.
- 
-I'm applying the same discipline I bring from a prior career in a high-stakes decision-making field: reasoning through trade-offs, documenting why a decision was made (not just what was built), and treating infrastructure as something to understand from the ground up rather than skip past.
- 
-## What I'm building
- 
-- **[Asymptora](https://github.com/asymptora)** — a structured, evidence-driven engineering curriculum I'm developing together with my partner, going from Linux/sysadmin fundamentals through a full Java backend track. Every module closes only with real, demonstrated evidence — no self-reported completion.
-- **[www](https://github.com/asymptora/www)** *(in progress)* — the Asymptora public site, which I'm building the same way my partner documents our shared infrastructure: RFCs, ADRs, and explicit trade-offs, so the decisions behind it are visible, not just the result.
-## How I work
- 
-- Decisions get written down before they get built — RFC/ADR style, trade-offs included.
-- No claim without evidence: a working feature, a passing test, a real terminal output.
-- I'm early in this transition and I'm not hiding that — what I want visible is the *way* I think through problems, not a polished illusion of experience I don't have yet.
- 
+# Janaína Cazuza
+
+Sistemas elétricos e armazenamento em baterias (BESS). Leio o requisito técnico no original (Procedimentos de Rede, notas técnicas do ONS, resoluções da ANEEL) e trabalho com dado público, com o método à mostra.
+
+## Foco
+
+- **Conexão à rede:** requisitos de acesso, Procedimentos de Rede e notas técnicas do ONS.
+- **Cortes de geração:** restrições de rede e o que elas mostram sobre onde o sistema está no limite.
+- **BESS:** dimensionamento, despacho, degradação e conformidade com o requisito de conexão.
+- **Recursos baseados em inversores:** comportamento na rede e requisitos de grid-forming.
+
+## Ferramentas
+
+- Python e SQL para dados; Linux, git e GitHub Actions.
+- A caminho: pandapower e OpenDSS para regime permanente e distribuição.
+
+## Como trabalho
+
+- Fonte primária primeiro, com versão e data da conferência: norma e nota técnica mudam, e o número vale para a versão que foi lida.
+- Decisão escrita antes de ser construída (RFC/ADR), com os trade-offs.
+- Nenhuma afirmação sem evidência: teste que passa, resultado reproduzível, dado com fonte e licença.
+- Erro se corrige em público, no mesmo lugar em que foi publicado.
+
+## Trabalho público
+
+- [Asymptora](https://www.asymptora.com/janaina): pesquisa independente sobre o setor elétrico brasileiro, feita com Higor Cazuza. Meu perfil e meus escritos.
+- [asymptora/dados](https://github.com/asymptora/dados): séries públicas do ONS, da CCEE e da ANEEL usadas nas análises.
+- [Substack](https://substack.com/@janainacazuza): ensaios.
+
+## Contato
+
+janaina@asymptora.com | [LinkedIn](https://www.linkedin.com/in/janainacazuza) | [X](https://x.com/Nainacazuza) | [Bluesky](https://bsky.app/profile/janainacazuza.bsky.social)
