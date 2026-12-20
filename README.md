@@ -1,32 +1,19 @@
 # Janaína Cazuza
 
-Sistemas elétricos e armazenamento em baterias (BESS). Leio o requisito técnico no original (Procedimentos de Rede, notas técnicas do ONS, resoluções da ANEEL) e trabalho com dado público, com o método à mostra.
+Analista de dados do setor elétrico. Python, SQL e matemática aplicadas a sistemas elétricos e armazenamento em baterias (BESS), com dado público e a conta à mostra.
 
-## Foco
+## O que faço
 
-- **Conexão à rede:** requisitos de acesso, Procedimentos de Rede e notas técnicas do ONS.
-- **Cortes de geração:** restrições de rede e o que elas mostram sobre onde o sistema está no limite.
-- **BESS:** dimensionamento, despacho, degradação e conformidade com o requisito de conexão.
-- **Recursos baseados em inversores:** comportamento na rede e requisitos de grid-forming.
-
-## Ferramentas
-
-- Python e SQL para dados; Linux, git e GitHub Actions.
-- A caminho: pandapower e OpenDSS para regime permanente e distribuição.
-
-## Como trabalho
-
-- Fonte primária primeiro, com versão e data da conferência: norma e nota técnica mudam, e o número vale para a versão que foi lida.
-- Decisão escrita antes de ser construída (RFC/ADR), com os trade-offs.
-- Nenhuma afirmação sem evidência: teste que passa, resultado reproduzível, dado com fonte e licença.
-- Erro se corrige em público, no mesmo lugar em que foi publicado.
+- **Análise de dados:** coleta, limpeza, validação e visualização de séries públicas, sempre com o método e o dado à mostra.
+- **Ferramentas:** Python (pandas), SQL, Linux, git e GitHub Actions.
+- **Domínio:** setor elétrico brasileiro. Requisitos de conexão à rede (Procedimentos de Rede e notas técnicas do ONS), cortes de geração e restrições de rede, armazenamento em baterias (BESS).
 
 ## Trabalho público
 
-- [Asymptora](https://www.asymptora.com/janaina): pesquisa independente sobre o setor elétrico brasileiro, feita com Higor Cazuza. Meu perfil e meus escritos.
-- [asymptora/dados](https://github.com/asymptora/dados): séries públicas do ONS, da CCEE e da ANEEL usadas nas análises.
+- [asymptora/dados](https://github.com/asymptora/dados): coletores e séries públicas do ONS, da CCEE e da ANEEL, com fonte e licença por série.
+- [Asymptora](https://www.asymptora.com/janaina): pesquisa independente sobre o setor elétrico brasileiro. Meu perfil e escritos.
 - [Substack](https://substack.com/@janainacazuza): ensaios.
 
 ## Contato
 
-janaina@asymptora.com | [LinkedIn](https://www.linkedin.com/in/janainacazuza) | [X](https://x.com/Nainacazuza) | [Bluesky](https://bsky.app/profile/janainacazuza.bsky.social)
+janaina@asymptora.com | [LinkedIn](https://www.linkedin.com/in/janainacazuza)
