@@ -11,7 +11,7 @@ Analista de dados do setor elétrico. Python, SQL e matemática aplicadas a sist
 ## Trabalho público
 
 - [asymptora/dados](https://github.com/asymptora/dados): coletores e séries públicas do ONS, da CCEE e da ANEEL, com fonte e licença por série.
-- [Asymptora](https://www.asymptora.com/janaina): pesquisa independente sobre o setor elétrico brasileiro. Meu perfil e escritos.
+- [Asymptora](https://www.asymptora.com/): painéis diários do sistema elétrico brasileiro, com dado público. Os de [Operação e rede](https://www.asymptora.com/paineis/operacao/) e de [Distribuição](https://www.asymptora.com/paineis/distribuicao/) são meus.
 - [Substack](https://substack.com/@janainacazuza): ensaios.
 
 ## Contato
