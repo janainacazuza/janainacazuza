@@ -1,10 +1,10 @@
 # Janaína Cazuza
 
-Analista de dados do setor elétrico. Python, SQL e matemática aplicadas a sistemas elétricos e armazenamento em baterias (BESS), com dado público e a conta à mostra.
+Analista de dados do setor elétrico. Python, SQL e matemática aplicadas a sistemas elétricos e armazenamento em baterias (BESS), com dados públicos e cálculos verificáveis.
 
 ## O que faço
 
-- **Análise de dados:** coleta, limpeza, validação e visualização de séries públicas, sempre com o método e o dado à mostra.
+- **Análise de dados:** coleta, limpeza, validação e visualização de séries públicas, com método, premissas e dados documentados.
 - **Ferramentas:** Python (pandas), SQL, Linux, git e GitHub Actions.
 - **Domínio:** setor elétrico brasileiro. Requisitos de conexão à rede (Procedimentos de Rede e notas técnicas do ONS), cortes de geração e restrições de rede, armazenamento em baterias (BESS).
 
